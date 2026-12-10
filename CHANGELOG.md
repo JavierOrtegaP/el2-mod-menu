@@ -3,8 +3,7 @@
 ## 1.0.1 — 2026-10-04
 
 - No changes to the mod itself. The download now comes with the current README (a screenshot, how to support the
-  project), and Mod Menu is also on [Nexus Mods](https://www.nexusmods.com/endlesslegend2/mods/8), updated with
-  every release.
+  project).
 
 ## 1.0.0 — 2026-10-04
 
